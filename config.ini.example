@@ -1,0 +1,10 @@
+[Printer]
+name = Canon GX3000 Series
+pdf_folder = C:\manuales
+
+[Server]
+host = 0.0.0.0
+port = 5000
+
+[Ghostscript]
+path = C:\Program Files\gs\gs10.06.0\bin\gswin64c.exe
